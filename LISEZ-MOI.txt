@@ -1,0 +1,11 @@
+METTRE L'APPLICATION EN LIGNE (Netlify)
+1. Décompressez le fichier ZIP.
+2. Ouvrez https://app.netlify.com/drop dans votre navigateur.
+3. Déposez le dossier « joyce » (ou le ZIP). Créez un compte gratuit pour conserver le site.
+4. Essayez l'adresse obtenue sur votre téléphone, passez une commande test.
+5. Sur téléphone : menu du navigateur > Ajouter à l'écran d'accueil.
+
+AVANT DE PARTAGER L'ADRESSE
+- produits.js : vos vrais noms, prix et photos (photos à placer dans le dossier images).
+- index.html : complétez « Livraison et échanges » (en français et en anglais).
+- Redéposez le dossier après chaque modification.
