@@ -1,0 +1,75 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Joyce Premium Wig Collection</title>
+<meta name="description" content="Perruques Joyce Premium : choisissez votre modèle et commandez sur WhatsApp.">
+<meta name="theme-color" content="#4a1238"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png">
+<style>
+:root{color-scheme:light dark;--bg:#fff6ee;--card:#fff;--ink:#2a0f23;--p:#8c1f52;--on:#fff;--gold:#7a5410;--line:#dcc3d2}
+@media(prefers-color-scheme:dark){:root{--bg:#1c0a17;--card:#2d1326;--ink:#f8edf3;--p:#e6b7d2;--on:#2a0f23;--gold:#e0bd73;--line:#5a3450}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+header,main{max-width:760px;margin:auto;padding:14px 18px}main{padding-bottom:120px}
+header{display:flex;justify-content:space-between;align-items:center;gap:10px}
+h1,h2,.brand{font-family:Georgia,serif;font-weight:400}h1{font-size:30px;line-height:1.15}.brand{color:var(--gold);font-size:18px}
+button,.btn{font:600 14px system-ui,sans-serif;min-height:44px;padding:8px 14px;border-radius:24px;border:1.5px solid var(--p);background:transparent;color:var(--p);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.full{width:100%;margin-top:10px}.on{background:var(--p);color:var(--on)}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;margin-bottom:8px}
+.pic{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:90px 90px 14px 14px;margin-bottom:10px}
+.big{max-width:380px;margin:auto}
+nav{position:fixed;bottom:0;left:0;right:0;background:var(--card);border-top:1px solid var(--line);display:flex;justify-content:center;gap:6px;padding:8px 4px calc(8px + env(safe-area-inset-bottom))}
+input{width:100%;min-height:46px;margin-top:8px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:10px;font-size:16px}
+.brand{display:flex;align-items:center;gap:8px;line-height:1.2}.brand img{width:44px;height:44px;animation:float 4s ease-in-out infinite}
+.hero{background:linear-gradient(120deg,#5a1740,#a82e5c,#d9735a,#5a1740);background-size:300% 300%;animation:glow 10s ease infinite;color:#fff;border-radius:28px;padding:8px 20px 18px}
+.on{background:linear-gradient(135deg,#8c1f52,#b9484a);color:#fff;border-color:transparent}
+button,.btn{transition:transform .15s}button:active,.btn:active{transform:scale(.95)}
+.go .card,.go h1,.go h2{animation:up .5s ease both}.go .card:nth-child(2){animation-delay:.1s}.go .card:nth-child(3){animation-delay:.2s}
+.fav{float:right;min-height:36px;padding:2px 10px;font-size:18px}
+nav{gap:3px}nav button{padding:6px 9px;font-size:13px}
+@keyframes up{from{opacity:0;transform:translateY(16px)}}@keyframes float{50%{transform:translateY(-4px)}}@keyframes glow{50%{background-position:100% 50%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<header><span class="brand"><img src="logo.svg" alt="">Joyce Premium Wig Collection</span><button id="install"></button><button id="lang"></button></header>
+<main id="app"></main><nav id="nav"></nav>
+<script src="produits.js"></script>
+<script>
+const T={fr:{inst:"Installer",pay:"Mode de paiement",favs:"Mes favoris",other:"Autre (à convenir)",how:"Sur iPhone : ouvrez le site dans Safari, touchez Partager, puis « Sur l’écran d’accueil ». Sur Android : menu du navigateur, puis « Installer l’application ».",home:"Accueil",shop:"Collection",quiz:"Mon guide",cart:"Panier",info:"Infos",title:"Une couronne pour chaque moment de votre vie",intro:"Pour quelle occasion cherchez-vous votre perruque ?",best:"Les coups de cœur",help:"Parler à une conseillère",all:"Toutes",len:["Courte","Mi-longue","Longue","Très longue"],occ:["Tous les jours","Travail","Mariage","Soirée"],search:"Chercher un modèle",see:"Voir",ask:"Prix sur demande",add:"Ajouter au panier",q:"Demander sur WhatsApp",ideal:"Ma perruque idéale",ql:"Quelle longueur ?",qo:"Pour quelle occasion ?",pick:"Notre sélection",empty:"Votre panier est vide.",none:"Aucun modèle trouvé.",del:"Retirer",name:"Votre nom",city:"Pays et ville de livraison",send:"Commander sur WhatsApp",need:"Indiquez votre nom, votre lieu de livraison et un mode de paiement.",order:"Bonjour Joyce, je commande",hello:"Bonjour Joyce, je souhaite un conseil.",infos:[["Commande et paiement","Votre commande part sur WhatsApp. Le prix, les frais de livraison et le paiement sont confirmés avec vous avant tout envoi."],["Livraison et échanges","[À compléter : pays livrés, délais, conditions d’échange]"],["Vos données","Le nom et l’adresse saisis servent uniquement à préparer le message WhatsApp. Votre panier reste enregistré sur votre appareil."]]},
+en:{inst:"Install",pay:"Payment method",favs:"My favourites",other:"Other (to be agreed)",how:"On iPhone: open the site in Safari, tap Share, then “Add to Home Screen”. On Android: browser menu, then “Install app”.",home:"Home",shop:"Shop",quiz:"Wig finder",cart:"Cart",info:"Info",title:"A crown for every moment of your life",intro:"What is the occasion?",best:"Favourites",help:"Talk to an advisor",all:"All",len:["Short","Medium","Long","Extra long"],occ:["Everyday","Work","Wedding","Evening"],search:"Search a style",see:"View",ask:"Price on request",add:"Add to cart",q:"Ask on WhatsApp",ideal:"Find my wig",ql:"Which length?",qo:"Which occasion?",pick:"Our picks",empty:"Your cart is empty.",none:"No style found.",del:"Remove",name:"Your name",city:"Delivery country and city",send:"Order on WhatsApp",need:"Please enter your name, delivery location and a payment method.",order:"Hello Joyce, I would like to order",hello:"Hello Joyce, I would like some advice.",infos:[["Ordering and payment","Your order is sent on WhatsApp. Price, delivery fee and payment are confirmed with you before anything ships."],["Delivery and exchanges","[To complete: countries, delays, exchange terms]"],["Your data","Your name and address are only used to prepare the WhatsApp message. Your cart is saved on your device."]]}};
+const PAY=["MTN Mobile Money","Orange Money","Interac e-Transfer","Visa / Mastercard","PayPal","Apple Pay"];
+let pay=-1,fav=[],prompt_=null;
+try{fav=JSON.parse(localStorage.getItem("jf")||"[]")}catch(e){}
+const P=window.PRODUITS,app=document.getElementById("app");
+let lang=navigator.language.startsWith("fr")?"fr":"en",view="home",cur=0,f=-1,s="",ql=-1,qo=-1,cart=[],nom="",ville="";
+try{cart=JSON.parse(localStorage.getItem("jp")||"[]").filter(i=>P[i])}catch(e){}
+const t=()=>T[lang],wa=m=>"https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(m);
+const pic=p=>p.photo?`<img class="pic" src="${p.photo}" alt="${p.nom}">`:`<div class="pic" role="img" aria-label="${p.nom}" style="background:repeating-linear-gradient(96deg,${p.teinte} 0 7px,#0004 9px 11px,${p.teinte} 14px)"></div>`;
+const card=i=>`<div class="card"><button class="fav" data-fav="${i}" aria-label="${t().favs}" aria-pressed="${fav.includes(i)}">${fav.includes(i)?"♥":"♡"}</button>${pic(P[i])}<b>${P[i].nom}</b><br><small>${t().len[P[i].long]} · ${P[i].prix||t().ask}</small><button class="full" data-see="${i}">${t().see}</button></div>`;
+const chips=(k,l,sel)=>`<div class="row">${l.map((v,i)=>`<button class="${i===sel?"on":""}" aria-pressed="${i===sel}" data-${k}="${i}">${v}</button>`).join("")}</div>`;
+const list=()=>P.map((p,i)=>(f<0||p.long===f)&&p.nom.toLowerCase().includes(s.toLowerCase())?card(i):"").join("")||t().none;
+const link=(m,x,c="")=>`<a class="btn full ${c}" target="_blank" rel="noopener" href="${wa(m)}">${x}</a>`;
+const V={
+home:()=>`<div class="hero"><h1>${t().title}</h1><p>${t().intro}</p></div>${chips("moment",t().occ,-1)}${fav.length?`<h2>${t().favs}</h2><div class="grid">${fav.filter(i=>P[i]).map(card).join("")}</div>`:""}<h2>${t().best}</h2><div class="grid">${card(2)}${card(1)}</div>${link(t().hello,t().help,"on")}`,
+shop:()=>`<h1>${t().shop}</h1><input id="s" type="search" aria-label="${t().search}" placeholder="${t().search}" value="">${`<div class="row"><button data-len="-1" class="${f<0?"on":""}">${t().all}</button></div>`}${chips("len",t().len,f)}<div class="grid" id="list">${list()}</div>`,
+quiz:()=>{const r=P.map((p,i)=>[i,(p.long===ql)*2+(p.occ===qo)*3]).sort((a,b)=>b[1]-a[1]).slice(0,2);return `<h1>${t().ideal}</h1><h2>${t().ql}</h2>${chips("l",t().len,ql)}<h2>${t().qo}</h2>${chips("o",t().occ,qo)}${ql>=0&&qo>=0?`<h2>${t().pick}</h2><div class="grid">${r.map(x=>card(x[0])).join("")}</div>`:""}`},
+item:()=>{const p=P[cur];return `<div class="big">${pic(p)}<h1>${p.nom}</h1><p>${t().len[p.long]} · ${t().occ[p.occ]}<br><b>${p.prix||t().ask}</b></p><button class="full on" data-add="${cur}">${t().add}</button>${link(t().hello+" ("+p.nom+")",t().q)}</div>`},
+cart:()=>cart.length?`<h1>${t().cart}</h1>${cart.map((i,k)=>`<div class="card">${P[i].nom} · ${P[i].prix||t().ask} <button data-del="${k}">${t().del}</button></div>`).join("")}<input id="nom" aria-label="${t().name}" placeholder="${t().name}"><input id="ville" aria-label="${t().city}" placeholder="${t().city}"><h2>${t().pay}</h2>${chips("pay",[...PAY,t().other],pay)}<p id="err" role="alert"></p><button class="full on" id="send">${t().send}</button>`:`<h1>${t().cart}</h1><p>${t().empty}</p><button class="full on" data-go="shop">${t().shop}</button>`,
+info:()=>`<h1>${t().info}</h1>${t().infos.map(x=>`<div class="card"><h2>${x[0]}</h2><p>${x[1]}</p></div>`).join("")}`};
+function draw(){document.documentElement.lang=lang;document.getElementById("lang").textContent=lang.toUpperCase();document.getElementById("lang").setAttribute("aria-label",lang==="fr"?"Français, passer en anglais":"English, switch to French");document.getElementById("install").textContent="⬇ "+t().inst;
+document.getElementById("nav").innerHTML=["home","shop","quiz","cart","info"].map(v=>`<button class="${v===view?"on":""}" data-go="${v}">${t()[v]}${v==="cart"&&cart.length?" ("+cart.length+")":""}</button>`).join("");
+app.innerHTML=V[view]();for(const [id,v] of [["s",s],["nom",nom],["ville",ville]]){const e=document.getElementById(id);if(e)e.value=v}
+try{localStorage.setItem("jp",JSON.stringify(cart))}catch(e){}}
+document.addEventListener("input",e=>{const x=e.target;if(x.id==="s"){s=x.value;document.getElementById("list").innerHTML=list()}if(x.id==="nom")nom=x.value;if(x.id==="ville")ville=x.value});
+document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const d=b.dataset,old=view;
+if(b.id==="lang")lang=lang==="fr"?"en":"fr";
+if(b.id==="send"){if(!nom.trim()||!ville.trim()||pay<0){document.getElementById("err").textContent=t().need;return}location.href=wa(t().order+" : "+cart.map(i=>P[i].nom).join(", ")+". "+nom+", "+ville+". "+t().pay+" : "+[...PAY,t().other][pay]+".");return}
+if(b.id==="install"){if(prompt_){prompt_.prompt();prompt_=null}else alert(t().how);return}
+if(d.pay)pay=+d.pay;if(d.fav){const i=+d.fav;fav=fav.includes(i)?fav.filter(x=>x!==i):[...fav,i];try{localStorage.setItem("jf",JSON.stringify(fav))}catch(e){}}
+if(d.go)view=d.go;if(d.see){cur=+d.see;view="item"}if(d.add){cart.push(+d.add);view="cart"}if(d.del)cart.splice(+d.del,1);
+if(d.len)f=+d.len;if(d.l)ql=+d.l;if(d.o)qo=+d.o;if(d.moment){qo=+d.moment;view="quiz"}
+app.className="";draw();if(view!==old){app.className="go";scrollTo(0,0)}});
+addEventListener("beforeinstallprompt",e=>{e.preventDefault();prompt_=e});
+addEventListener("appinstalled",()=>document.getElementById("install").hidden=true);
+app.className="go";draw();
+if(matchMedia("(display-mode: standalone)").matches)document.getElementById("install").hidden=true;
+if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js");
+</script></body></html>
